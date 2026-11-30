@@ -137,6 +137,37 @@
         "settings": {
           "vnext": [
             {
+              "address": "freenl.strettenvpn.com",
+              "port": 443,
+              "users": [
+                {
+                  "id": "b04a708a-7e56-45f9-9557-2d6253a8de6e",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "sun6-21.userapi.com",
+            "publicKey": "yhUfTGgu5PYRlFqMnRZkxffH_aU05AFUToGI8_EKF28",
+            "shortId": "8248954896",
+            "fingerprint": "ios",
+            "allowInsecure": false,
+            "show": false
+          }
+        }
+      },
+      {
+        "tag": "lte-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "api.cloudconsole.ru",
               "port": 443,
               "users": [
@@ -163,7 +194,7 @@
         }
       },
       {
-        "tag": "lte-2",
+        "tag": "lte-3",
         "protocol": "vless",
         "settings": {
           "vnext": [
