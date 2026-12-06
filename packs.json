@@ -137,11 +137,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "freenl.strettenvpn.com",
+              "address": "api.cloudconsole.ru",
               "port": 443,
               "users": [
                 {
-                  "id": "b04a708a-7e56-45f9-9557-2d6253a8de6e",
+                  "id": "ada16414-ea27-433b-b448-f77744493deb",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -153,10 +153,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "sun6-21.userapi.com",
-            "publicKey": "yhUfTGgu5PYRlFqMnRZkxffH_aU05AFUToGI8_EKF28",
-            "shortId": "8248954896",
-            "fingerprint": "ios",
+            "serverName": "vk.com",
+            "publicKey": "xejt7baNPj-ZmBgQVNW0MikXcVuLSro14gb6EyW4rAA",
+            "shortId": "ab000000",
+            "fingerprint": "chrome",
             "allowInsecure": false,
             "show": false
           }
@@ -168,11 +168,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "l90909l.vip",
-              "port": 8082,
+              "address": "89.223.6.106",
+              "port": 8443,
               "users": [
                 {
-                  "id": "b4bc10bf-80f9-40c9-b4e5-29817c2f0992",
+                  "id": "e2ea4e27-3497-4174-a085-734d6473f2f2",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -184,10 +184,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "id.vk.com",
-            "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-            "shortId": "",
-            "fingerprint": "chrome",
+            "serverName": "storage.yandexcloud.net",
+            "publicKey": "5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo",
+            "shortId": "026cb5f83f28c41b",
+            "fingerprint": "firefox",
             "allowInsecure": false,
             "show": false
           }
@@ -199,11 +199,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "direct.newsportal.click",
-              "port": 8443,
+              "address": "89.223.6.106",
+              "port": 24445,
               "users": [
                 {
-                  "id": "554c6aaa-2265-4fe4-be51-f2d3b32b4250",
+                  "id": "e2ea4e27-3497-4174-a085-734d6473f2f2",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -215,10 +215,72 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "max.ru",
-            "publicKey": "eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI",
-            "shortId": "10e8df4315515493",
-            "fingerprint": "",
+            "serverName": "storage.yandexcloud.net",
+            "publicKey": "5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo",
+            "shortId": "026cb5f83f28c41b",
+            "fingerprint": "firefox",
+            "allowInsecure": false,
+            "show": false
+          }
+        }
+      },
+      {
+        "tag": "lte-4",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "89.223.6.106",
+              "port": 24446,
+              "users": [
+                {
+                  "id": "e2ea4e27-3497-4174-a085-734d6473f2f2",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "storage.yandexcloud.net",
+            "publicKey": "5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo",
+            "shortId": "026cb5f83f28c41b",
+            "fingerprint": "firefox",
+            "allowInsecure": false,
+            "show": false
+          }
+        }
+      },
+      {
+        "tag": "lte-5",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "ru1server.rabstvo.shop",
+              "port": 443,
+              "users": [
+                {
+                  "id": "5b8fb9a7-70b4-4d38-90eb-9f72e6ddf783",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.max.ru",
+            "publicKey": "Irvu1ScKMHoj6FBEPmYdj5RGvdpj1qwVLrQTu_OzNyY",
+            "shortId": "bbb76504",
+            "fingerprint": "chrome",
             "allowInsecure": false,
             "show": false
           }
