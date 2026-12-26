@@ -5,6 +5,5 @@
 #announce: Бесплатный обход белых списков РФ 🏳🇷🇺 | ТГ : @Hibypass
 #traffic-limit: ∞
 #traffic-remaining: ∞
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn76.whitenetwork.cloud:7452?security=reality&encryption=none&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=190c27ae5f2e4d2c#🇪🇺LTE | 1 🌐 RU
-vless://c009221d-2569-4db8-9a19-1e62fd6f918c@cdn564.birtix-vids.net:33385?security=reality&encryption=none&pbk=n1i84cqP3hV_5L2AFMlKrSiOaasBEFJ_JdwFCNRA_gI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=avito.ru&sid=036240c9ea9f8ff4#🇪🇺LTE | 2 🌐 RU
-vless://5370cb8c-4d43-4544-b162-f6975fd406b5@de2.x8lab.org:443?security=reality&encryption=none&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&headerType=none&fp=chrome&type=tcp&sni=static.yandex.net&sid=c44bcdb731f12c41#🇪🇺LTE | 3 🌐 RU
+vless://b04a708a-7e56-45f9-9557-2d6253a8de6e@freenl.strettenvpn.com:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=yhUfTGgu5PYRlFqMnRZkxffH_aU05AFUToGI8_EKF28&security=reality&sid=8248954896&sni=sun6-21.userapi.com&type=tcp#🇪🇺LTE | 1 🌐 RU
+vless://b4bc10bf-80f9-40c9-b4e5-29817c2f0992@l90909l.vip:8082?encryption=none&fp=&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&serviceName=vless-grpc-reality&sni=id.vk.com&type=grpc#🇪🇺LTE | 2 🌐 RU
