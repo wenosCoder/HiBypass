@@ -137,11 +137,42 @@
         "settings": {
           "vnext": [
             {
-              "address": "nw.shadownet.pro",
-              "port": 8443,
+              "address": "sub-edge-18-1g.whitenw.net",
+              "port": 10458,
               "users": [
                 {
-                  "id": "03e6c071-d34b-4236-9d06-a57cc364bede",
+                  "id": "1962ec0b-becc-418b-ada4-b459738e909a",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "max.ru",
+            "publicKey": "NcusujNOLaj9kiNIAMzg3BKdb3WYXMdkCgfeNHyie1E",
+            "shortId": "67ca97db5f330f5f",
+            "fingerprint": "randomized",
+            "allowInsecure": false,
+            "show": false
+          }
+        }
+      },
+      {
+        "tag": "lte-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "84.201.172.121",
+              "port": 443,
+              "users": [
+                {
+                  "id": "e527ec25-e22c-4111-bac7-eb5d36f93011",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -154,40 +185,9 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "yandex.ru",
-            "publicKey": "RDoffndyw7wskux1uVqjlPPe_ikh3cisVEoyleiRlR4",
+            "publicKey": "CF49-iS9dsHBwvqYFoDs_T3Me8TT0FpNW2kibGBkVXY",
             "shortId": "",
-            "fingerprint": "qq",
-            "allowInsecure": false,
-            "show": false
-          }
-        }
-      },
-      {
-        "tag": "lte-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "m247-fi-01.live",
-              "port": 443,
-              "users": [
-                {
-                  "id": "701ea834-7c31-4544-95d6-f0a4dfe40b36",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "storage.yandex.net",
-            "publicKey": "KYlgK96xPZJq10GbhF-BaCXRxXc9XzxzfICdooYvMlg",
-            "shortId": "d020b987f84eb78a",
-            "fingerprint": "firefox",
+            "fingerprint": "safari",
             "allowInsecure": false,
             "show": false
           }
@@ -199,11 +199,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "freenl.strettenvpn.com",
-              "port": 443,
+              "address": "158.160.190.15",
+              "port": 8443,
               "users": [
                 {
-                  "id": "b04a708a-7e56-45f9-9557-2d6253a8de6e",
+                  "id": "50ed9601-ebd4-4ba7-a234-ffe642d351cd",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -215,10 +215,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "sun6-21.userapi.com",
-            "publicKey": "yhUfTGgu5PYRlFqMnRZkxffH_aU05AFUToGI8_EKF28",
-            "shortId": "8248954896",
-            "fingerprint": "ios",
+            "serverName": "ads.x5.ru",
+            "publicKey": "GtR_ZuUkKAvY22-mOhrGYK0eyzliFCrZkoqFV7BfjHg",
+            "shortId": "335cb6cbe00da58b",
+            "fingerprint": "chrome",
             "allowInsecure": false,
             "show": false
           }
@@ -230,11 +230,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "l90909l.vip",
-              "port": 8082,
+              "address": "84.201.145.188",
+              "port": 443,
               "users": [
                 {
-                  "id": "b4bc10bf-80f9-40c9-b4e5-29817c2f0992",
+                  "id": "39bf509b-5f65-4ed5-b69e-e14e9b8cec8a",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -246,9 +246,40 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "id.vk.com",
-            "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-            "shortId": "",
+            "serverName": "ads.x5.ru",
+            "publicKey": "gNtMcbWBz1AeV6giQ5gPUrKLJPDFJsilotaoYPxr-Bg",
+            "shortId": "27edb008",
+            "fingerprint": "chrome",
+            "allowInsecure": false,
+            "show": false
+          }
+        }
+      },
+      {
+        "tag": "lte-5",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "api.cloudconsole.ru",
+              "port": 443,
+              "users": [
+                {
+                  "id": "ada16414-ea27-433b-b448-f77744493deb",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "vk.com",
+            "publicKey": "xejt7baNPj-ZmBgQVNW0MikXcVuLSro14gb6EyW4rAA",
+            "shortId": "ab000000",
             "fingerprint": "chrome",
             "allowInsecure": false,
             "show": false
