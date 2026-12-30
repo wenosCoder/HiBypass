@@ -5,9 +5,3 @@
 #announce: Бесплатный обход белых списков РФ 🏳🇷🇺 | ТГ : @Hibypass
 #traffic-limit: ∞
 #traffic-remaining: ∞
-vless://b04a708a-7e56-45f9-9557-2d6253a8de6e@freenl.strettenvpn.com:443?&security=reality&flow=xtls-rprx-vision&pbk=yhUfTGgu5PYRlFqMnRZkxffH_aU05AFUToGI8_EKF28&sid=8248954896&fp=ios&sni=sun6-21.userapi.com&type=tcp&headerType=none&host=sun6-21.userapi.com&path=%2F#🇪🇺LTE | 1 🌐 RU
-vless://701ea834-7c31-4544-95d6-f0a4dfe40b36@m247-fi-01.live:443?security=reality&encryption=none&pbk=KYlgK96xPZJq10GbhF-BaCXRxXc9XzxzfICdooYvMlg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.net&sid=d020b987f84eb78a#🇪🇺LTE | 2 🌐 RU
-vless://b4bc10bf-80f9-40c9-b4e5-29817c2f0992@l90909l.vip:8082?type=grpc&headerType=none&security=reality&encryption=none&sni=id.vk.com&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&serviceName=vless-grpc-reality#🇪🇺LTE | 3 🌐 RU
-vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@bs.u1.1tut1.click:443?type=grpc&security=reality&encryption=none&sni=id.vk.com&fp=safari&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&serviceName=vless-grpc-reality&mode=gun#🇪🇺LTE | 4 🌐 RU
-vless://c9fc8236-ab91-43c6-b110-5b356c4b8873@sub-edge-09x-1g.whitenw.net:10490?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=taxi.yandex.ru&fp=chrome&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326#🇪🇺LTE | 5 🌐 RU
-vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@pl.u1.1tut1.click:443?type=grpc&security=reality&encryption=none&sni=id.vk.com&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&spx=%2F&serviceName=vless-grpc-reality&mode=gun#🇪🇺LTE | 6 🌐 RU
